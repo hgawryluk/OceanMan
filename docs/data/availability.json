@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-09-16T12:55:44.299212",
+  "generated_at": "2026-12-21T16:06:31.084691",
   "schedules": {
     "delfin": {
-      "fetched_at": "2026-09-16T12:38:35.569842",
-      "source_url": "https://sport.um.warszawa.pl/documents/63416001/127865416/Aktualizacja+duzy+basen+%282%29+delfin+wrz.pdf/bea2bb80-106d-bdf9-b3ea-5b0126e66877?t=1789468969367",
+      "fetched_at": "2026-12-21T16:06:19.233010",
+      "source_url": "https://sport.um.warszawa.pl/documents/63416001/0/Aktualizacja+duzy+basen+delfin+dec+2026.pdf/93022a3e-a028-c039-5604-90cb594a30d8?t=1796380712092",
       "slots": [
         {
           "weekday": "friday",
@@ -135,14 +135,14 @@
           "weekday": "friday",
           "slot_start": "16:00",
           "slot_end": "16:30",
-          "free_lanes": 4,
+          "free_lanes": 5,
           "total_lanes": 6
         },
         {
           "weekday": "friday",
           "slot_start": "16:30",
           "slot_end": "17:00",
-          "free_lanes": 3,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
@@ -156,14 +156,14 @@
           "weekday": "friday",
           "slot_start": "17:30",
           "slot_end": "18:00",
-          "free_lanes": 4,
+          "free_lanes": 3,
           "total_lanes": 6
         },
         {
           "weekday": "friday",
           "slot_start": "18:00",
           "slot_end": "18:30",
-          "free_lanes": 5,
+          "free_lanes": 2,
           "total_lanes": 6
         },
         {
@@ -345,14 +345,14 @@
           "weekday": "monday",
           "slot_start": "16:00",
           "slot_end": "16:30",
-          "free_lanes": 3,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
           "weekday": "monday",
           "slot_start": "16:30",
           "slot_end": "17:00",
-          "free_lanes": 3,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
@@ -1185,14 +1185,14 @@
           "weekday": "tuesday",
           "slot_start": "16:00",
           "slot_end": "16:30",
-          "free_lanes": 4,
+          "free_lanes": 5,
           "total_lanes": 6
         },
         {
           "weekday": "tuesday",
           "slot_start": "16:30",
           "slot_end": "17:00",
-          "free_lanes": 4,
+          "free_lanes": 5,
           "total_lanes": 6
         },
         {
@@ -1395,14 +1395,14 @@
           "weekday": "wednesday",
           "slot_start": "16:00",
           "slot_end": "16:30",
-          "free_lanes": 4,
+          "free_lanes": 5,
           "total_lanes": 6
         },
         {
           "weekday": "wednesday",
           "slot_start": "16:30",
           "slot_end": "17:00",
-          "free_lanes": 4,
+          "free_lanes": 5,
           "total_lanes": 6
         },
         {
@@ -1478,8 +1478,8 @@
       ]
     },
     "foka": {
-      "fetched_at": "2026-09-05T22:10:45.514190",
-      "source_url": "https://sport.um.warszawa.pl/documents/63416001/0/rezerwacja+tor%C3%B3w+wrzesie%C5%84.pdf/26e5df89-3ec9-bfaf-ac05-5b7427f6efe6?t=1787924462128",
+      "fetched_at": "2026-12-21T16:06:22.191769",
+      "source_url": "https://sport.um.warszawa.pl/documents/63416001/0/2026.12.01+Rezerwacja+tor%C3%B3w.pdf/ac957e74-caa6-ea7b-45dc-06f15edde6e4?t=1796036003388",
       "slots": [
         {
           "weekday": "friday",
@@ -1828,7 +1828,7 @@
           "weekday": "monday",
           "slot_start": "14:30",
           "slot_end": "15:00",
-          "free_lanes": 2,
+          "free_lanes": 3,
           "total_lanes": 6
         },
         {
@@ -2059,21 +2059,21 @@
           "weekday": "saturday",
           "slot_start": "15:00",
           "slot_end": "15:30",
-          "free_lanes": 6,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
           "weekday": "saturday",
           "slot_start": "15:30",
           "slot_end": "16:00",
-          "free_lanes": 6,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
           "weekday": "saturday",
           "slot_start": "16:00",
           "slot_end": "16:30",
-          "free_lanes": 6,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
@@ -2241,28 +2241,28 @@
           "weekday": "sunday",
           "slot_start": "12:00",
           "slot_end": "12:30",
-          "free_lanes": 6,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
           "weekday": "sunday",
           "slot_start": "12:30",
           "slot_end": "13:00",
-          "free_lanes": 6,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
           "weekday": "sunday",
           "slot_start": "13:00",
           "slot_end": "13:30",
-          "free_lanes": 6,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
           "weekday": "sunday",
           "slot_start": "13:30",
           "slot_end": "14:00",
-          "free_lanes": 6,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
@@ -2283,7 +2283,7 @@
           "weekday": "sunday",
           "slot_start": "15:00",
           "slot_end": "15:30",
-          "free_lanes": 6,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
@@ -2388,14 +2388,14 @@
           "weekday": "thursday",
           "slot_start": "06:30",
           "slot_end": "07:00",
-          "free_lanes": 4,
+          "free_lanes": 5,
           "total_lanes": 6
         },
         {
           "weekday": "thursday",
           "slot_start": "07:00",
           "slot_end": "07:30",
-          "free_lanes": 4,
+          "free_lanes": 5,
           "total_lanes": 6
         },
         {
@@ -2612,14 +2612,14 @@
           "weekday": "tuesday",
           "slot_start": "06:30",
           "slot_end": "07:00",
-          "free_lanes": 4,
+          "free_lanes": 5,
           "total_lanes": 6
         },
         {
           "weekday": "tuesday",
           "slot_start": "07:00",
           "slot_end": "07:30",
-          "free_lanes": 4,
+          "free_lanes": 5,
           "total_lanes": 6
         },
         {
@@ -2647,14 +2647,14 @@
           "weekday": "tuesday",
           "slot_start": "09:00",
           "slot_end": "09:30",
-          "free_lanes": 6,
+          "free_lanes": 2,
           "total_lanes": 6
         },
         {
           "weekday": "tuesday",
           "slot_start": "09:30",
           "slot_end": "10:00",
-          "free_lanes": 6,
+          "free_lanes": 2,
           "total_lanes": 6
         },
         {
@@ -2668,56 +2668,56 @@
           "weekday": "tuesday",
           "slot_start": "10:30",
           "slot_end": "11:00",
-          "free_lanes": 5,
+          "free_lanes": 6,
           "total_lanes": 6
         },
         {
           "weekday": "tuesday",
           "slot_start": "11:00",
           "slot_end": "11:30",
-          "free_lanes": 5,
+          "free_lanes": 6,
           "total_lanes": 6
         },
         {
           "weekday": "tuesday",
           "slot_start": "11:30",
           "slot_end": "12:00",
-          "free_lanes": 3,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
           "weekday": "tuesday",
           "slot_start": "12:00",
           "slot_end": "12:30",
-          "free_lanes": 3,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
           "weekday": "tuesday",
           "slot_start": "12:30",
           "slot_end": "13:00",
-          "free_lanes": 3,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
           "weekday": "tuesday",
           "slot_start": "13:00",
           "slot_end": "13:30",
-          "free_lanes": 5,
+          "free_lanes": 6,
           "total_lanes": 6
         },
         {
           "weekday": "tuesday",
           "slot_start": "13:30",
           "slot_end": "14:00",
-          "free_lanes": 5,
+          "free_lanes": 6,
           "total_lanes": 6
         },
         {
           "weekday": "tuesday",
           "slot_start": "14:00",
           "slot_end": "14:30",
-          "free_lanes": 2,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
@@ -2738,7 +2738,7 @@
           "weekday": "tuesday",
           "slot_start": "15:30",
           "slot_end": "16:00",
-          "free_lanes": 6,
+          "free_lanes": 4,
           "total_lanes": 6
         },
         {
@@ -2955,7 +2955,7 @@
           "weekday": "wednesday",
           "slot_start": "15:00",
           "slot_end": "15:30",
-          "free_lanes": 6,
+          "free_lanes": 2,
           "total_lanes": 6
         },
         {
@@ -3052,511 +3052,497 @@
       ]
     },
     "inflancka": {
-      "fetched_at": "2026-09-16T12:38:43.454617",
-      "source_url": "https://sport.um.warszawa.pl/documents/45173230/76631828/Kopia+harmonogram+od+2+14.09.pdf/b749f3ea-57da-7d8b-302c-1a7aee1811b8?t=1789370251998",
+      "fetched_at": "2026-12-21T16:06:27.017974",
+      "source_url": "https://sport.um.warszawa.pl/documents/45173230/76631828/Kopia+harmonogram+pop+21-27.12.pdf/c395606e-a6f2-d4b0-93b1-a2f7f61ce5cf?t=1797593769067",
       "slots": [
         {
           "weekday": "friday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 3,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 3,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 3,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 3,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 5,
-          "total_lanes": 10
-        },
-        {
-          "weekday": "friday",
-          "slot_start": "13:45",
-          "slot_end": "14:00",
-          "free_lanes": 5,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 1,
-          "total_lanes": 10
-        },
-        {
-          "weekday": "friday",
-          "slot_start": "16:00",
-          "slot_end": "16:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 5,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 5,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 5,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 6,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "friday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 1,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 1,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
@@ -3570,133 +3556,133 @@
           "weekday": "monday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 1,
+          "free_lanes": 3,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 3,
+          "free_lanes": 5,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 3,
+          "free_lanes": 5,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 1,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 3,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 3,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 1,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 2,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 2,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 2,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 2,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 1,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 3,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 3,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 1,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 2,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 2,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 4,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "13:45",
           "slot_end": "14:00",
-          "free_lanes": 4,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
@@ -3710,28 +3696,28 @@
           "weekday": "monday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 2,
+          "free_lanes": 4,
           "total_lanes": 10
         },
         {
@@ -3759,42 +3745,42 @@
           "weekday": "monday",
           "slot_start": "16:00",
           "slot_end": "16:15",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
@@ -3815,84 +3801,84 @@
           "weekday": "monday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 2,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 2,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 2,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 2,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 2,
+          "free_lanes": 0,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 2,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 4,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 3,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 2,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 2,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 3,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "monday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 3,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
@@ -3913,427 +3899,413 @@
           "weekday": "saturday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 7,
-          "total_lanes": 10
-        },
-        {
-          "weekday": "saturday",
-          "slot_start": "13:45",
-          "slot_end": "14:00",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 8,
-          "total_lanes": 10
-        },
-        {
-          "weekday": "saturday",
-          "slot_start": "16:00",
-          "slot_end": "16:15",
-          "free_lanes": 6,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 6,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 6,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 6,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "saturday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
@@ -4473,133 +4445,133 @@
           "weekday": "sunday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 6,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 6,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 6,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 6,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 6,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 9,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "13:45",
           "slot_end": "14:00",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 9,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 9,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 9,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "sunday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 9,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
@@ -4767,427 +4739,413 @@
           "weekday": "thursday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 5,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 5,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 7,
-          "total_lanes": 10
-        },
-        {
-          "weekday": "thursday",
-          "slot_start": "13:45",
-          "slot_end": "14:00",
-          "free_lanes": 8,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 4,
-          "total_lanes": 10
-        },
-        {
-          "weekday": "thursday",
-          "slot_start": "16:00",
-          "slot_end": "16:15",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 0,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 2,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 1,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 4,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
           "weekday": "thursday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 7,
+          "free_lanes": 10,
           "total_lanes": 10
         },
         {
@@ -5271,126 +5229,126 @@
           "weekday": "tuesday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 4,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 4,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 4,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 2,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 2,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 2,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 2,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 2,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 2,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 3,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 3,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
@@ -5411,112 +5369,112 @@
           "weekday": "tuesday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 4,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 4,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 2,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 2,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 3,
+          "free_lanes": 4,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 3,
+          "free_lanes": 4,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 1,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 1,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "16:00",
           "slot_end": "16:15",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 1,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
           "weekday": "tuesday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 1,
+          "free_lanes": 2,
           "total_lanes": 10
         },
         {
@@ -5621,210 +5579,210 @@
           "weekday": "wednesday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 1,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 1,
+          "free_lanes": 5,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 1,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 3,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 3,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 3,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 5,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 5,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 3,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 2,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 2,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 2,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 2,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 2,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 2,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 6,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 7,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 7,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
@@ -5838,440 +5796,440 @@
           "weekday": "wednesday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 2,
+          "free_lanes": 5,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 2,
+          "free_lanes": 5,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 2,
+          "free_lanes": 4,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 2,
+          "free_lanes": 4,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 1,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 1,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 3,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 3,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "16:00",
           "slot_end": "16:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 1,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 1,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 2,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 2,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 3,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 3,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 2,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 3,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 3,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 3,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 3,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 2,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 1,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 1,
+          "free_lanes": 7,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 6,
+          "free_lanes": 8,
           "total_lanes": 10
         },
         {
           "weekday": "wednesday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 7,
+          "free_lanes": 8,
           "total_lanes": 10
         }
       ]
     },
     "potocka": {
-      "fetched_at": "2026-07-17T00:47:26.247931",
-      "source_url": "https://sport.um.warszawa.pl/documents/63417001/83286109/GRAFIK+BAZA+29.06.26+-+05.07.26+%E2%80%94+vol+1.pdf/2a844806-8363-28e7-d012-9f1d29623511?t=1782476718755",
+      "fetched_at": "2026-12-21T16:06:31.079437",
+      "source_url": "https://sport.um.warszawa.pl/documents/63417001/83286109/GRAFIK+Draft+BEZ+NAZW+vol.2.pdf/1d2eb4d7-ede7-3d0c-9eba-137c620137c2?t=1797493669304",
       "slots": [
         {
           "weekday": "friday",
           "slot_start": "06:00",
           "slot_end": "06:15",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "13:45",
           "slot_end": "14:00",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
@@ -6292,245 +6250,245 @@
           "weekday": "friday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "16:00",
           "slot_end": "16:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "21:30",
           "slot_end": "21:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "21:45",
           "slot_end": "22:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "22:00",
           "slot_end": "22:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "22:15",
           "slot_end": "22:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "22:30",
           "slot_end": "22:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "friday",
           "slot_start": "22:45",
           "slot_end": "23:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "06:00",
           "slot_end": "06:15",
-          "free_lanes": 8,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
@@ -6558,7 +6516,7 @@
           "weekday": "monday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 7,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
@@ -6572,182 +6530,182 @@
           "weekday": "monday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 8,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 8,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 8,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 8,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 8,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 8,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 8,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 8,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 8,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 8,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 8,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 8,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 8,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 8,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "13:45",
           "slot_end": "14:00",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
@@ -6761,182 +6719,182 @@
           "weekday": "monday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 7,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 7,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 7,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 7,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 7,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 8,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 8,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "16:00",
           "slot_end": "16:15",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 8,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 8,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 8,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 8,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 8,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 8,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 8,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 8,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
@@ -6950,21 +6908,21 @@
           "weekday": "monday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 8,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 8,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "monday",
           "slot_start": "21:30",
           "slot_end": "21:45",
-          "free_lanes": 8,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
@@ -7006,945 +6964,945 @@
           "weekday": "saturday",
           "slot_start": "06:00",
           "slot_end": "06:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "13:45",
           "slot_end": "14:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "16:00",
           "slot_end": "16:15",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "21:30",
           "slot_end": "21:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "21:45",
           "slot_end": "22:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "22:00",
           "slot_end": "22:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "22:15",
           "slot_end": "22:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "22:30",
           "slot_end": "22:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "saturday",
           "slot_start": "22:45",
           "slot_end": "23:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "06:00",
           "slot_end": "06:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "13:45",
           "slot_end": "14:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "16:00",
           "slot_end": "16:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "21:30",
           "slot_end": "21:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "21:45",
           "slot_end": "22:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "22:00",
           "slot_end": "22:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "22:15",
           "slot_end": "22:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "sunday",
           "slot_start": "22:30",
           "slot_end": "22:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
@@ -7958,469 +7916,469 @@
           "weekday": "thursday",
           "slot_start": "06:00",
           "slot_end": "06:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "13:45",
           "slot_end": "14:00",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "16:00",
           "slot_end": "16:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "21:30",
           "slot_end": "21:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "21:45",
           "slot_end": "22:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "22:00",
           "slot_end": "22:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "22:15",
           "slot_end": "22:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "thursday",
           "slot_start": "22:30",
           "slot_end": "22:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
@@ -8434,469 +8392,469 @@
           "weekday": "tuesday",
           "slot_start": "06:00",
           "slot_end": "06:15",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "13:45",
           "slot_end": "14:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "16:00",
           "slot_end": "16:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "21:30",
           "slot_end": "21:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "21:45",
           "slot_end": "22:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "22:00",
           "slot_end": "22:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "22:15",
           "slot_end": "22:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "tuesday",
           "slot_start": "22:30",
           "slot_end": "22:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
@@ -8910,469 +8868,469 @@
           "weekday": "wednesday",
           "slot_start": "06:00",
           "slot_end": "06:15",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "06:15",
           "slot_end": "06:30",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "06:30",
           "slot_end": "06:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "06:45",
           "slot_end": "07:00",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "07:00",
           "slot_end": "07:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "07:15",
           "slot_end": "07:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "07:30",
           "slot_end": "07:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "07:45",
           "slot_end": "08:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "08:00",
           "slot_end": "08:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "08:15",
           "slot_end": "08:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "08:30",
           "slot_end": "08:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "08:45",
           "slot_end": "09:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "09:00",
           "slot_end": "09:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "09:15",
           "slot_end": "09:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "09:30",
           "slot_end": "09:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "09:45",
           "slot_end": "10:00",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "10:00",
           "slot_end": "10:15",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "10:15",
           "slot_end": "10:30",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "10:30",
           "slot_end": "10:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "10:45",
           "slot_end": "11:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "11:00",
           "slot_end": "11:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "11:15",
           "slot_end": "11:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "11:30",
           "slot_end": "11:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "11:45",
           "slot_end": "12:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "12:00",
           "slot_end": "12:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "12:15",
           "slot_end": "12:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "12:30",
           "slot_end": "12:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "12:45",
           "slot_end": "13:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "13:00",
           "slot_end": "13:15",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "13:15",
           "slot_end": "13:30",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "13:30",
           "slot_end": "13:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "13:45",
           "slot_end": "14:00",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "14:00",
           "slot_end": "14:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "14:15",
           "slot_end": "14:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "14:30",
           "slot_end": "14:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "14:45",
           "slot_end": "15:00",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "15:00",
           "slot_end": "15:15",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "15:15",
           "slot_end": "15:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "15:30",
           "slot_end": "15:45",
-          "free_lanes": 0,
+          "free_lanes": 6,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "15:45",
           "slot_end": "16:00",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "16:00",
           "slot_end": "16:15",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "16:15",
           "slot_end": "16:30",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "16:30",
           "slot_end": "16:45",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "16:45",
           "slot_end": "17:00",
-          "free_lanes": 0,
+          "free_lanes": 1,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "17:00",
           "slot_end": "17:15",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "17:15",
           "slot_end": "17:30",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "17:30",
           "slot_end": "17:45",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "17:45",
           "slot_end": "18:00",
-          "free_lanes": 0,
+          "free_lanes": 2,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "18:00",
           "slot_end": "18:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "18:15",
           "slot_end": "18:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "18:30",
           "slot_end": "18:45",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "18:45",
           "slot_end": "19:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "19:00",
           "slot_end": "19:15",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "19:15",
           "slot_end": "19:30",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "19:30",
           "slot_end": "19:45",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "19:45",
           "slot_end": "20:00",
-          "free_lanes": 0,
+          "free_lanes": 3,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "20:00",
           "slot_end": "20:15",
-          "free_lanes": 0,
+          "free_lanes": 4,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "20:15",
           "slot_end": "20:30",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "20:30",
           "slot_end": "20:45",
-          "free_lanes": 0,
+          "free_lanes": 5,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "20:45",
           "slot_end": "21:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "21:00",
           "slot_end": "21:15",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "21:15",
           "slot_end": "21:30",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "21:30",
           "slot_end": "21:45",
-          "free_lanes": 0,
+          "free_lanes": 7,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "21:45",
           "slot_end": "22:00",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "22:00",
           "slot_end": "22:15",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "22:15",
           "slot_end": "22:30",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
           "weekday": "wednesday",
           "slot_start": "22:30",
           "slot_end": "22:45",
-          "free_lanes": 0,
+          "free_lanes": 8,
           "total_lanes": 8
         },
         {
