@@ -89,8 +89,7 @@ def build(run_parsers: bool = False, from_json: bool = False) -> None:
 
     def _rewrite(html: str, today_day: str) -> str:
         for d in WEEKDAYS:
-            target = "index.html" if d == today_day else f"{d}.html"
-            html = html.replace(f'href="/?day={d}"', f'href="{target}"')
+            html = html.replace(f'href="/?day={d}"', f'href="{d}.html"')
         html = html.replace('href="/static/', 'href="static/')
         html = html.replace('src="/static/', 'src="static/')
         html = html.replace('href="/manifest.webmanifest"', 'href="manifest.webmanifest"')
@@ -104,9 +103,11 @@ def build(run_parsers: bool = False, from_json: bool = False) -> None:
         for day in WEEKDAYS:
             resp = client.get(f"/?day={day}")
             html = _rewrite(resp.data.decode("utf-8"), today)
-            filename = "index.html" if day == today else f"{day}.html"
-            (dist / filename).write_text(html, encoding="utf-8")
-            print(f"  {filename} ({day})")
+            (dist / f"{day}.html").write_text(html, encoding="utf-8")
+            print(f"  {day}.html")
+            if day == today:
+                (dist / "index.html").write_text(html, encoding="utf-8")
+                print(f"  index.html ({day})")
 
     # Render about page
     resp = client.get("/about")
@@ -143,7 +144,7 @@ def build(run_parsers: bool = False, from_json: bool = False) -> None:
         (dist / "404.html").write_text(html_404, encoding="utf-8")
         print("  404.html")
 
-    print(f"\nDone — {len(WEEKDAYS) + 2} pages + root files written to dist/")
+    print(f"\nDone — {len(WEEKDAYS) + 4} pages + root files written to dist/")
 
 
 if __name__ == "__main__":
