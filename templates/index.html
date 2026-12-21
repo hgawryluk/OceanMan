@@ -32,10 +32,7 @@
     <!-- Canonical -->
     <link rel="canonical" href="{{ site_url }}/">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0" rel="stylesheet">
+    <link rel="stylesheet" href="/static/fonts.css">
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
@@ -74,6 +71,7 @@
 
 <main data-day="{{ selected_day }}">
     <div class="container">
+        <h1 class="visually-hidden">Dostępność torów pływackich w Warszawie</h1>
 
         {# ── Availability legend ── #}
         <div class="legend">
@@ -124,7 +122,7 @@
             {% for pool in pools %}
             <section class="pool-card" data-pool-key="{{ pool.key }}" data-pool-name="{{ pool.name }}">
 
-                <div class="pool-card__header" role="button" aria-expanded="true" aria-controls="slots-{{ pool.key }}">
+                <div class="pool-card__header" role="button" tabindex="0" aria-expanded="true" aria-controls="slots-{{ pool.key }}">
                     <div class="pool-card__info">
                         <div class="pool-card__name-row">
                             <h2 class="pool-card__name">{{ pool.name }}</h2>
@@ -147,13 +145,17 @@
                 </div>
 
                 {% if pool.data %}
-                <div class="pool-card__meta">
-                    Zaktualizowano: {{ pool.data.schedule.fetched_at[:16] | replace('T', ' ') }}
+                <div class="pool-card__meta"{% if pool.data.schedule.valid_to %} data-valid-to="{{ pool.data.schedule.valid_to }}"{% endif %}>
+                    {% if pool.valid_label %}<span class="pool-card__validity">Harmonogram: {{ pool.valid_label }}</span> · {% endif %}Zaktualizowano: {{ pool.data.schedule.fetched_at[:16] | replace('T', ' ') }}
+                    <span class="pool-card__expired" hidden>Harmonogram wygasł — dane mogą być nieaktualne</span>
                 </div>
                 {% endif %}
 
                 <div class="slots-container" id="slots-{{ pool.key }}">
-                    {% if pool.slots %}
+                    {% if pool.closed %}
+                    <p class="empty-state">Ośrodek nieczynny tego dnia.</p>
+
+                    {% elif pool.slots %}
                     <div class="slots-list">
                         {% set ns = namespace(prev_hour='') %}
                         {% for slot in pool.slots %}
@@ -354,8 +356,7 @@
 
             var header = card.querySelector('.pool-card__header');
             if (!header) return;
-            header.addEventListener('click', function(e) {
-                if (e.target.closest('.maps-btn')) return;
+            function toggle() {
                 var isNowCollapsed = !card.classList.contains('pool-card--collapsed');
                 setCardCollapsed(card, isNowCollapsed);
                 var list = getCollapsed();
@@ -363,7 +364,27 @@
                 if (isNowCollapsed && idx === -1) list.push(key);
                 if (!isNowCollapsed && idx !== -1) list.splice(idx, 1);
                 saveCollapsed(list);
+            }
+            header.addEventListener('click', function(e) {
+                if (e.target.closest('.maps-btn')) return;
+                toggle();
             });
+            header.addEventListener('keydown', function(e) {
+                if (e.target !== header) return;
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggle();
+                }
+            });
+        });
+    }
+
+    function markExpired() {
+        var d = new Date();
+        var today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+        document.querySelectorAll('.pool-card__meta[data-valid-to]').forEach(function (meta) {
+            var warn = meta.querySelector('.pool-card__expired');
+            if (warn) warn.hidden = meta.dataset.validTo >= today;
         });
     }
 
@@ -385,6 +406,7 @@
 
     document.addEventListener('DOMContentLoaded', function () {
         markToday();
+        markExpired();
         updateAll();
         tick();
         initCollapse();

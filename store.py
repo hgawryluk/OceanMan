@@ -35,6 +35,10 @@ def init_db():
                 note       TEXT
             );
         """)
+        existing = {row[1] for row in con.execute("PRAGMA table_info(schedules)")}
+        for column in ("valid_to", "closed_days"):
+            if column not in existing:
+                con.execute(f"ALTER TABLE schedules ADD COLUMN {column} TEXT")
 
 
 def upsert_schedule(schedule: PoolSchedule):
@@ -55,10 +59,13 @@ def upsert_schedule(schedule: PoolSchedule):
             con.execute("DELETE FROM schedules WHERE id = ?", (old[0],))
 
         cur = con.execute(
-            "INSERT INTO schedules (pool, valid_from, fetched_at, source_url, source_hash) VALUES (?,?,?,?,?)",
+            "INSERT INTO schedules (pool, valid_from, valid_to, closed_days, fetched_at, source_url, source_hash)"
+            " VALUES (?,?,?,?,?,?,?)",
             (
                 schedule.pool,
                 str(schedule.valid_from) if schedule.valid_from else None,
+                str(schedule.valid_to) if schedule.valid_to else None,
+                ",".join(schedule.closed_days),
                 schedule.fetched_at.isoformat(),
                 schedule.source_url,
                 schedule.source_hash,
@@ -87,7 +94,9 @@ def get_schedule(pool: str) -> dict | None:
             "SELECT * FROM slots WHERE schedule_id = ? ORDER BY weekday, slot_start",
             (sched["id"],),
         ).fetchall()
-        return {"schedule": dict(sched), "slots": [dict(s) for s in slots]}
+        schedule = dict(sched)
+        schedule["closed_days"] = [d for d in (schedule.get("closed_days") or "").split(",") if d]
+        return {"schedule": schedule, "slots": [dict(s) for s in slots]}
 
 
 def get_last_hash(pool: str) -> str | None:

@@ -31,6 +31,16 @@ Aby zatrzymać stary proces przed restartem (Windows):
 Stop-Process -Name python -Force -ErrorAction SilentlyContinue
 ```
 
+## Odświeżanie danych na stronie
+
+Strony pływalni blokują adresy IP GitHub Actions, więc dane trzeba pobrać lokalnie. Jedno polecenie pobiera harmonogramy, commituje `docs/data/` i pushuje (to uruchamia deploy na GitHub Pages):
+
+```powershell
+powershell -File refresh.ps1                      # -Python <ścieżka do python.exe>, -NoPush
+```
+
+Kod wyjścia `1` oznacza, że któraś pływalnia wymaga uwagi (błąd pobierania albo wygasły harmonogram). Skrypt można podpiąć pod Harmonogram zadań Windows.
+
 ## Testy
 
 ```powershell

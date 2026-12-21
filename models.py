@@ -20,3 +20,5 @@ class PoolSchedule:
     source_url: str
     source_hash: str
     slots: list[SlotReading] = field(default_factory=list)
+    valid_to: date | None = None
+    closed_days: list[str] = field(default_factory=list)

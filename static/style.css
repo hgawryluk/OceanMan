@@ -437,6 +437,30 @@ body {
     color: var(--c-muted);
     border-bottom: 1px solid var(--glass-border);
 }
+.pool-card__expired {
+    display: block;
+    margin-top: 0.2rem;
+    color: #FFB547;
+    font-weight: 600;
+}
+.pool-card__expired[hidden] { display: none; }
+
+.pool-card__header:focus-visible {
+    outline: 2px solid var(--c-accent);
+    outline-offset: -2px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
 
 /* ═══════════════════════════════════════
    SLOTS — primary content
@@ -542,6 +566,7 @@ body {
     backdrop-filter: blur(8px);
     -webkit-backdrop-filter: blur(8px);
 }
+.lane-badge[hidden] { display: none; }
 .lane-badge.level-6 { background: var(--lv-6-bg); color: var(--lv-6-label); border: 1px solid rgba( 74,222,128,0.28); }
 .lane-badge.level-5 { background: var(--lv-5-bg); color: var(--lv-5-label); border: 1px solid rgba(134,239,172,0.22); }
 .lane-badge.level-4 { background: var(--lv-4-bg); color: var(--lv-4-label); border: 1px solid rgba(163,230, 53,0.22); }

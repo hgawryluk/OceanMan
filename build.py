@@ -13,7 +13,7 @@ Output: dist/index.html (today) + dist/<weekday>.html (other 6 days)
 import json
 import shutil
 import sys
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 
 import store
@@ -28,6 +28,10 @@ WEEKDAYS = [
 
 def _today() -> str:
     return datetime.now().strftime("%A").lower()
+
+
+def _iso_date(value: str | None) -> date | None:
+    return date.fromisoformat(value) if value else None
 
 
 def _load_from_json() -> None:
@@ -51,7 +55,9 @@ def _load_from_json() -> None:
         ]
         schedule = PoolSchedule(
             pool=key,
-            valid_from=None,
+            valid_from=_iso_date(pool_data.get("valid_from")),
+            valid_to=_iso_date(pool_data.get("valid_to")),
+            closed_days=pool_data.get("closed_days", []),
             fetched_at=datetime.fromisoformat(pool_data["fetched_at"]),
             source_url=pool_data["source_url"],
             source_hash=f"json-{pool_data['fetched_at']}",

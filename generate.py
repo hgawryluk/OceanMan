@@ -12,7 +12,7 @@ Output:
 """
 import json
 import sys
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 
 import store
@@ -42,6 +42,9 @@ def generate(run_parsers: bool = False) -> None:
         schedules[key] = {
             "fetched_at": data["schedule"]["fetched_at"],
             "source_url": data["schedule"]["source_url"],
+            "valid_from": data["schedule"].get("valid_from"),
+            "valid_to": data["schedule"].get("valid_to"),
+            "closed_days": data["schedule"].get("closed_days", []),
             # Strip schedule_id (internal FK); keep only the 5 public keys
             "slots": [{k: s[k] for k in SLOT_KEYS} for s in data["slots"]],
         }
@@ -61,6 +64,7 @@ def generate(run_parsers: bool = False) -> None:
             "status": "ok" if data else "no_data",
             "slot_count": len(data["slots"]) if data else 0,
             "last_fetched": data["schedule"]["fetched_at"] if data else None,
+            "valid_to": data["schedule"].get("valid_to") if data else None,
             "last_checked": last["checked_at"] if last else None,
             "last_error": store.get_last_error(key),
         }
@@ -88,11 +92,18 @@ def generate(run_parsers: bool = False) -> None:
 
     print(f"\nDone. Generated at {generated_at}")
 
-    problems = {key: info for key, info in meta_pools.items() if info["status"] != "ok" or info["last_error"]}
+    today = date.today().isoformat()
+    for info in meta_pools.values():
+        info["expired"] = bool(info["valid_to"] and info["valid_to"] < today)
+
+    problems = {
+        key: info for key, info in meta_pools.items()
+        if info["status"] != "ok" or info["last_error"] or info["expired"]
+    }
     if problems:
         print("\n/!\\ Pools needing attention:")
         for key, info in problems.items():
-            reason = info["last_error"] or "no data"
+            reason = info["last_error"] or (f"schedule expired {info['valid_to']}" if info["expired"] else "no data")
             print(f"  - {info['name']}: {reason} (last fetched: {info['last_fetched'] or 'never'})")
         return False
     return True

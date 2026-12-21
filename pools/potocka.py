@@ -1,6 +1,6 @@
 import io
 import re
-from datetime import datetime
+from datetime import date, datetime
 
 import pdfplumber
 
@@ -45,14 +45,15 @@ def discover() -> str | None:
 
 def parse(pdf_bytes: bytes, source_url: str, source_hash: str) -> PoolSchedule:
     with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
-        slots = _parse_page(pdf.pages[0])
+        slots, dates = _parse_page(pdf.pages[0])
 
     if not slots:
         raise ValueError("Potocka: parser produced no slots")
 
     return PoolSchedule(
         pool="potocka",
-        valid_from=None,
+        valid_from=min(dates) if dates else None,
+        valid_to=max(dates) if dates else None,
         fetched_at=datetime.now(),
         source_url=source_url,
         source_hash=source_hash,
@@ -60,10 +61,10 @@ def parse(pdf_bytes: bytes, source_url: str, source_hash: str) -> PoolSchedule:
     )
 
 
-def _parse_page(page) -> list[SlotReading]:
+def _parse_page(page) -> tuple[list[SlotReading], list[date]]:
     tables = page.find_tables()
     if not tables:
-        return []
+        return [], []
     t = tables[0]
 
     # --- Find the column-header row (contains "GODZ./TOR") ---
@@ -73,14 +74,14 @@ def _parse_page(page) -> list[SlotReading]:
             header_y = cell[1]
             break
     if header_y is None:
-        return []
+        return [], []
 
     header_cells = sorted(
         [c for c in t.cells if abs(c[1] - header_y) < 2],
         key=lambda c: c[0],
     )
     if len(header_cells) < COLS_PER_DAY * 7:
-        return []
+        return [], []
 
     # --- Build day structure from header cells ---
     # Each 9-cell block: [GODZ./TOR, 1, 2, 3, 4, 5, 6, R, B]
@@ -101,13 +102,16 @@ def _parse_page(page) -> list[SlotReading]:
         key=lambda c: c[0],
     )
     weekdays: list[str] = []
+    dates: list[date] = []
     for cell in day_name_row:
         txt = (page.crop(cell).extract_text() or "").strip()
         m = DATE_RE.search(txt)
         if m:
             d, mo, y = int(m[1]), int(m[2]), int(m[3])
             weekdays.append(datetime(y, mo, d).strftime("%A").lower())
+            dates.append(date(y, mo, d))
     if len(weekdays) < 7:
+        dates = []
         # Fallback: fixed Mon–Sun order
         weekdays = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 
@@ -154,4 +158,4 @@ def _parse_page(page) -> list[SlotReading]:
                 total_lanes=TOTAL_LANES,
             ))
 
-    return slots
+    return slots, dates

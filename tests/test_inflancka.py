@@ -1,4 +1,5 @@
 import re
+from datetime import date
 
 import pytest
 
@@ -117,3 +118,30 @@ class TestKnownSlotValues:
         first = min(saturday, key=lambda s: s.slot_start)
         assert first.slot_start == "06:30"
         assert first.free_lanes == 9
+
+
+@pytest.fixture(scope="module")
+def closed_schedule(inflancka_closed_fixture):
+    data, url, md5 = inflancka_closed_fixture
+    return inflancka.parse(data, url, md5)
+
+
+class TestClosedDays:
+    """Week 21–27 Dec 2026: Thu–Sat pages read 'OŚRODEK NIECZYNNY' (one block over the whole grid)."""
+
+    def test_closed_days_detected(self, closed_schedule):
+        assert closed_schedule.closed_days == ["thursday", "friday", "saturday"]
+
+    def test_closed_days_have_no_slots(self, closed_schedule):
+        assert not {s.weekday for s in closed_schedule.slots} & {"thursday", "friday", "saturday"}
+
+    def test_open_days_still_parsed(self, closed_schedule):
+        assert {s.weekday for s in closed_schedule.slots} == {"monday", "tuesday", "wednesday", "sunday"}
+
+    def test_validity_range_read_from_header(self, closed_schedule):
+        assert closed_schedule.valid_from == date(2026, 12, 21)
+        assert closed_schedule.valid_to == date(2026, 12, 27)
+
+    def test_open_days_not_all_free(self, closed_schedule):
+        monday = [s for s in closed_schedule.slots if s.weekday == "monday"]
+        assert any(s.free_lanes < s.total_lanes for s in monday)

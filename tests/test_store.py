@@ -1,4 +1,5 @@
-from datetime import datetime
+import sqlite3
+from datetime import date, datetime
 
 import pytest
 
@@ -68,6 +69,38 @@ class TestUpsertAndGet:
         assert store.get_schedule("alpha") is not None
         assert store.get_schedule("beta") is not None
         assert store.get_schedule("gamma") is None
+
+
+class TestValidityAndClosedDays:
+    def test_round_trip(self):
+        sched = _make_schedule()
+        sched.valid_from = date(2026, 12, 21)
+        sched.valid_to = date(2026, 12, 27)
+        sched.closed_days = ["thursday", "friday"]
+        store.upsert_schedule(sched)
+        stored = store.get_schedule("testpool")["schedule"]
+        assert stored["valid_from"] == "2026-12-21"
+        assert stored["valid_to"] == "2026-12-27"
+        assert stored["closed_days"] == ["thursday", "friday"]
+
+    def test_defaults_when_not_set(self):
+        store.upsert_schedule(_make_schedule())
+        stored = store.get_schedule("testpool")["schedule"]
+        assert stored["valid_to"] is None
+        assert stored["closed_days"] == []
+
+    def test_init_db_migrates_old_schema(self, tmp_path, monkeypatch):
+        db = tmp_path / "old.db"
+        with sqlite3.connect(db) as con:
+            con.executescript("""
+                CREATE TABLE schedules (id INTEGER PRIMARY KEY, pool TEXT NOT NULL, valid_from TEXT,
+                    fetched_at TEXT NOT NULL, source_url TEXT NOT NULL, source_hash TEXT NOT NULL);
+            """)
+        monkeypatch.setattr(store, "DB_PATH", db)
+        store.init_db()
+        with sqlite3.connect(db) as con:
+            cols = {row[1] for row in con.execute("PRAGMA table_info(schedules)")}
+        assert {"valid_to", "closed_days"} <= cols
 
 
 class TestGetLastHash:

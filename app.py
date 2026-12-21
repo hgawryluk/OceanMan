@@ -1,5 +1,5 @@
 import logging
-from datetime import datetime, time as time_
+from datetime import date, datetime, time as time_
 
 from apscheduler.schedulers.background import BackgroundScheduler
 from flask import Flask, jsonify, redirect, render_template, request, send_from_directory, url_for
@@ -63,6 +63,16 @@ POOL_INFO = {
         "maps_url": "https://maps.google.com/?q=Pływalnia+Potocka+Warszawa",
     },
 }
+
+
+def _format_validity(valid_from: str | None, valid_to: str | None) -> str | None:
+    """'21–27 gru' (same month) or '28 gru – 3 sty'."""
+    if not valid_from or not valid_to:
+        return None
+    a, b = date.fromisoformat(valid_from), date.fromisoformat(valid_to)
+    if (a.year, a.month) == (b.year, b.month):
+        return f"{a.day}–{b.day} {PL_MONTHS[b.month - 1]}"
+    return f"{a.day} {PL_MONTHS[a.month - 1]} – {b.day} {PL_MONTHS[b.month - 1]}"
 
 
 def _lane_class(free: int, total: int) -> str:
@@ -160,6 +170,8 @@ def index():
             **info,
             "data":         data,
             "slots":        slots,
+            "valid_label":  _format_validity(*(data["schedule"].get(k) for k in ("valid_from", "valid_to"))) if data else None,
+            "closed":       bool(data) and selected_day in data["schedule"].get("closed_days", []),
             "current_slot": next((s for s in slots if s["is_current"]), None),
         })
 

@@ -1,6 +1,6 @@
 """Constants and helpers shared by all pool parser modules."""
 import re
-from datetime import datetime
+from datetime import date, datetime
 from typing import Callable
 from urllib.parse import urljoin
 
@@ -11,6 +11,10 @@ BASE_URL = "https://sport.um.warszawa.pl"
 HEADERS = {"User-Agent": "OceanMan/1.0 (personal pool schedule tracker)"}
 DATE_RE = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})")
 WHITE_THRESHOLD = 0.85
+RANGE_RE = re.compile(
+    r"od\s+(\d{1,2})\.(\d{2})\.(\d{4})\s*r?\.?\s*do\s+(\d{1,2})\.(\d{2})\.(\d{4})",
+    re.IGNORECASE,
+)
 
 
 def is_white(color) -> bool:
@@ -73,3 +77,15 @@ def find_latest_document_link(
     if candidates:
         return max(candidates, key=lambda x: x[0])[1]
     return fallback
+
+
+def parse_validity_range(text: str) -> tuple[date, date] | None:
+    """Extract a 'od DD.MM.YYYY do DD.MM.YYYY' validity range from schedule text."""
+    m = RANGE_RE.search(text)
+    if not m:
+        return None
+    d1, m1, y1, d2, m2, y2 = (int(g) for g in m.groups())
+    try:
+        return date(y1, m1, d1), date(y2, m2, d2)
+    except ValueError:
+        return None

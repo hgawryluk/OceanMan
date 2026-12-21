@@ -44,7 +44,18 @@ def discover() -> str | None:
     return _shared.find_latest_document_link(html, _matches)
 
 
-def _parse_page(page) -> tuple[str | None, list[SlotReading]]:
+def _is_closed_page(table, filled_rects) -> bool:
+    """A closed day ("OŚRODEK NIECZYNNY") is one big 'free'-coloured block over the whole grid."""
+    x0, top, x1, bottom = table.bbox
+    table_area = (x1 - x0) * (bottom - top)
+    return any(
+        _color_is_free(r["non_stroking_color"])
+        and (r["x1"] - r["x0"]) * (r["bottom"] - r["top"]) >= 0.5 * table_area
+        for r in filled_rects
+    )
+
+
+def _parse_page(page) -> tuple[str | None, list[SlotReading], bool]:
     # --- Detect weekday from table text ---
     weekday: str | None = None
     raw_table = page.extract_table()
@@ -63,12 +74,12 @@ def _parse_page(page) -> tuple[str | None, list[SlotReading]]:
                 break
 
     if not weekday:
-        return None, []
+        return None, [], False
 
     # --- Find table structure ---
     tables = page.find_tables()
     if not tables:
-        return weekday, []
+        return weekday, [], False
     t = tables[0]
 
     # Find Od, Do and lane column x-ranges from header cells
@@ -89,7 +100,7 @@ def _parse_page(page) -> tuple[str | None, list[SlotReading]]:
             break
 
     if od_x is None or do_x is None or not lane_xs:
-        return weekday, []
+        return weekday, [], False
 
     # Find row y-positions from Od column cells
     od_cells = sorted(
@@ -108,6 +119,9 @@ def _parse_page(page) -> tuple[str | None, list[SlotReading]]:
         if r.get("fill") and r.get("non_stroking_color") is not None
         and r["x1"] > r["x0"] and r["bottom"] > r["top"]
     ]
+
+    if _is_closed_page(t, filled_rects):
+        return weekday, [], True
 
     # --- Build slots using color detection ---
     total_lanes = len(lane_xs)
@@ -144,23 +158,31 @@ def _parse_page(page) -> tuple[str | None, list[SlotReading]]:
             total_lanes=total_lanes,
         ))
 
-    return weekday, slots
+    return weekday, slots, False
 
 
 def parse(pdf_bytes: bytes, source_url: str, source_hash: str) -> PoolSchedule:
     all_slots: list[SlotReading] = []
+    closed_days: list[str] = []
+    validity = None
 
     with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
         for page in pdf.pages:
-            _, slots = _parse_page(page)
+            weekday, slots, closed = _parse_page(page)
             all_slots.extend(slots)
+            if closed and weekday:
+                closed_days.append(weekday)
+            if validity is None:
+                validity = _shared.parse_validity_range(page.extract_text() or "")
 
     if not all_slots:
         raise ValueError("Inflancka: parser produced no slots")
 
     return PoolSchedule(
         pool="inflancka",
-        valid_from=None,
+        valid_from=validity[0] if validity else None,
+        valid_to=validity[1] if validity else None,
+        closed_days=closed_days,
         fetched_at=datetime.now(),
         source_url=source_url,
         source_hash=source_hash,

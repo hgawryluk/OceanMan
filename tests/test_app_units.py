@@ -2,7 +2,7 @@ from datetime import datetime, time
 
 import pytest
 
-from app import _lane_class, _prepare_slots
+from app import _format_validity, _lane_class, _prepare_slots
 
 
 class TestLaneClass:
@@ -87,3 +87,15 @@ class TestPrepareSlots:
         now = datetime(2024, 1, 15, 10, 0)
         result = _prepare_slots(self.RAW, "wednesday", now, False)
         assert result == []
+
+
+class TestFormatValidity:
+    def test_same_month(self):
+        assert _format_validity("2026-12-21", "2026-12-27") == "21–27 gru"
+
+    def test_across_months(self):
+        assert _format_validity("2026-12-28", "2027-01-03") == "28 gru – 3 sty"
+
+    def test_missing_dates(self):
+        assert _format_validity(None, "2026-12-27") is None
+        assert _format_validity("2026-12-21", None) is None

@@ -32,3 +32,8 @@ def potocka_fixture():
 @pytest.fixture(scope="session")
 def delfin_fixture():
     return _load("delfin.xlsx")
+
+
+@pytest.fixture(scope="session")
+def inflancka_closed_fixture():
+    return _load("inflancka_closed.pdf")

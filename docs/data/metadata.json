@@ -1,36 +1,40 @@
 {
-  "generated_at": "2026-12-21T16:06:31.084691",
+  "generated_at": "2026-12-21T16:21:52.065927",
   "pools": {
     "delfin": {
       "name": "Delfin",
       "status": "ok",
       "slot_count": 210,
-      "last_fetched": "2026-12-21T16:06:19.233010",
-      "last_checked": "2026-12-21T16:06:19.240004",
+      "last_fetched": "2026-12-21T16:21:41.624033",
+      "valid_to": null,
+      "last_checked": "2026-12-21T16:21:41.624033",
       "last_error": null
     },
     "foka": {
       "name": "Foka",
       "status": "ok",
       "slot_count": 224,
-      "last_fetched": "2026-12-21T16:06:22.191769",
-      "last_checked": "2026-12-21T16:06:22.196792",
+      "last_fetched": "2026-12-21T16:21:43.783483",
+      "valid_to": null,
+      "last_checked": "2026-12-21T16:21:43.785834",
       "last_error": null
     },
     "inflancka": {
       "name": "Inflancka",
       "status": "ok",
-      "slot_count": 421,
-      "last_fetched": "2026-12-21T16:06:27.017974",
-      "last_checked": "2026-12-21T16:06:27.021704",
+      "slot_count": 244,
+      "last_fetched": "2026-12-21T16:21:48.225917",
+      "valid_to": "2026-12-27",
+      "last_checked": "2026-12-21T16:21:48.235825",
       "last_error": null
     },
     "potocka": {
       "name": "Potocka",
       "status": "ok",
       "slot_count": 476,
-      "last_fetched": "2026-12-21T16:06:31.079437",
-      "last_checked": "2026-12-21T16:06:31.079812",
+      "last_fetched": "2026-12-21T16:21:52.049074",
+      "valid_to": null,
+      "last_checked": "2026-12-21T16:21:52.058930",
       "last_error": null
     }
   }

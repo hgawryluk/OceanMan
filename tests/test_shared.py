@@ -3,7 +3,9 @@ Tests for the shared `discover()` logic (pools/_shared.py) and each pool's
 link-matching predicate — the HTML-scraping half of a parser, which the
 fixture-based test_<pool>.py files don't exercise (those only cover parse()).
 """
-from pools._shared import find_latest_document_link
+from datetime import date
+
+from pools._shared import find_latest_document_link, parse_validity_range
 from pools.delfin import _matches as delfin_matches
 from pools.foka import _matches as foka_matches
 from pools.inflancka import _matches as inflancka_matches
@@ -121,3 +123,18 @@ class TestPotockaMatches:
 
     def test_rejects_unrelated_pdf(self):
         assert not potocka_matches("badania wody wrzesień")
+
+
+class TestParseValidityRange:
+    def test_parses_header_with_r_suffix(self):
+        text = "Harmonogram rezerwacji torów od 21.12.2026r do 27.12.2026r"
+        assert parse_validity_range(text) == (date(2026, 12, 21), date(2026, 12, 27))
+
+    def test_parses_without_r_suffix_and_across_months(self):
+        assert parse_validity_range("od 28.12.2026 do 03.01.2027") == (date(2026, 12, 28), date(2027, 1, 3))
+
+    def test_returns_none_when_absent(self):
+        assert parse_validity_range("Grafik torów") is None
+
+    def test_returns_none_for_impossible_date(self):
+        assert parse_validity_range("od 31.02.2026 do 01.03.2026") is None
